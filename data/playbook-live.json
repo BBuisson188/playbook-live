@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-11-03T19:22:11.736Z",
+  "exportedAt": "2026-12-19T23:09:25.253Z",
   "app": "Playbook Live",
   "categories": [
     {
@@ -28,16 +28,16 @@
     {
       "schemaVersion": 1,
       "id": "play_sk05wyj_9l6s",
-      "name": "41",
+      "name": "41 - simple",
       "description": "",
       "tags": [],
       "categoryId": "category_cve56a7_wttd",
       "courtType": "half",
       "createdAt": "2026-10-27T11:15:02.404Z",
-      "updatedAt": "2026-11-03T01:49:55.029Z",
+      "updatedAt": "2026-12-18T20:43:08.387Z",
       "steps": [
         {
-          "id": "step_lti8avu_9l6s",
+          "id": "step_19hv3x3_8nc1",
           "notes": "",
           "showPreviousStep": false,
           "entities": {
@@ -46,147 +46,15 @@
                 "id": "o_0mvluen_ieh8",
                 "side": "offense",
                 "number": 1,
-                "x": 336.2159118652344,
-                "y": 109.13311767578125
+                "x": 169.08148193359375,
+                "y": 178.7040557861328
               },
               {
                 "id": "o_08c2xlq_igs6",
                 "side": "offense",
                 "number": 2,
-                "x": 175.03375244140625,
-                "y": 157.8235626220703
-              },
-              {
-                "id": "o_ywzdjmw_il25",
-                "side": "offense",
-                "number": 3,
-                "x": 530.9777221679688,
-                "y": 114.17005920410156
-              },
-              {
-                "id": "o_nuk7dpk_imlq",
-                "side": "offense",
-                "number": 4,
-                "x": 321.1051025390625,
-                "y": 26
-              },
-              {
-                "id": "o_0tfi59z_inu7",
-                "side": "offense",
-                "number": 5,
-                "x": 305.9942626953125,
-                "y": 208.1929931640625
-              }
-            ],
-            "ball": {
-              "x": 358.2159118652344,
-              "y": 128.13311767578125,
-              "ownerId": "o_0mvluen_ieh8"
-            }
-          },
-          "actions": [
-            {
-              "id": "act_65q5x0l_0mxs",
-              "type": "move",
-              "actorId": "o_ywzdjmw_il25",
-              "from": {
-                "x": 530.9777221679688,
-                "y": 114.17005920410156
-              },
-              "to": {
-                "x": 566.236328125,
-                "y": 434.85540771484375
-              },
-              "targetPlayerId": null,
-              "control": null
-            },
-            {
-              "id": "act_ex8c5oa_0qhm",
-              "type": "move",
-              "actorId": "o_08c2xlq_igs6",
-              "from": {
-                "x": 175.03375244140625,
-                "y": 157.8235626220703
-              },
-              "to": {
-                "x": 99.4796142578125,
-                "y": 431.4974365234375
-              },
-              "targetPlayerId": null,
-              "control": null
-            },
-            {
-              "id": "act_l826zeo_0v2j",
-              "type": "move",
-              "actorId": "o_0tfi59z_inu7",
-              "from": {
-                "x": 305.9942626953125,
-                "y": 208.1929931640625
-              },
-              "to": {
-                "x": 329.5,
-                "y": 441.5713195800781
-              },
-              "targetPlayerId": null
-            },
-            {
-              "id": "act_woqvooy_14pf",
-              "type": "move",
-              "actorId": "o_nuk7dpk_imlq",
-              "from": {
-                "x": 321.1051025390625,
-                "y": 26
-              },
-              "to": {
-                "x": 211.97134399414062,
-                "y": 253.5254669189453
-              },
-              "targetPlayerId": null,
-              "control": {
-                "x": 321.1051025390625,
-                "y": 134.3178253173828
-              },
-              "delayed": true
-            },
-            {
-              "id": "act_80a5px6_jldb",
-              "type": "dribble",
-              "actorId": "o_0mvluen_ieh8",
-              "from": {
-                "x": 336.2159118652344,
-                "y": 109.13311767578125
-              },
-              "to": {
-                "x": 471.67034912109375,
-                "y": 259.5392761230469
-              },
-              "targetPlayerId": null,
-              "control": {
-                "x": 361.2792663574219,
-                "y": 213.54298400878906
-              }
-            }
-          ]
-        },
-        {
-          "id": "step_art0d0w_zwat",
-          "notes": "",
-          "showPreviousStep": false,
-          "entities": {
-            "players": [
-              {
-                "id": "o_0mvluen_ieh8",
-                "side": "offense",
-                "number": 1,
-                "x": 471.67034912109375,
-                "y": 259.5392761230469
-              },
-              {
-                "id": "o_08c2xlq_igs6",
-                "side": "offense",
-                "number": 2,
-                "x": 99.4796142578125,
-                "y": 431.4974365234375
+                "x": 119.8301773071289,
+                "y": 325.05078125
               },
               {
                 "id": "o_ywzdjmw_il25",
@@ -199,251 +67,90 @@
                 "id": "o_nuk7dpk_imlq",
                 "side": "offense",
                 "number": 4,
-                "x": 211.97134399414062,
-                "y": 253.5254669189453
+                "x": 536.35546875,
+                "y": 249.0630645751953
               },
               {
                 "id": "o_0tfi59z_inu7",
                 "side": "offense",
                 "number": 5,
-                "x": 329.5,
-                "y": 441.5713195800781
+                "x": 221.1471405029297,
+                "y": 451.6969909667969
               }
             ],
             "ball": {
-              "x": 493.67034912109375,
-              "y": 278.5392761230469,
+              "x": 191.08148193359375,
+              "y": 197.7040557861328,
               "ownerId": "o_0mvluen_ieh8"
             }
           },
           "actions": [
             {
-              "id": "act_kabvvkv_1hy9",
-              "type": "move",
-              "actorId": "o_0tfi59z_inu7",
-              "from": {
-                "x": 329.5,
-                "y": 441.5713195800781
-              },
-              "to": {
-                "x": 228.76113891601562,
-                "y": 444.9292907714844
-              },
-              "targetPlayerId": null,
-              "control": null
-            },
-            {
-              "id": "act_oknh07f_9vjx",
-              "type": "move",
-              "actorId": "o_ywzdjmw_il25",
-              "from": {
-                "x": 566.236328125,
-                "y": 434.85540771484375
-              },
-              "to": {
-                "x": 421.8439636230469,
-                "y": 455.003173828125
-              },
-              "targetPlayerId": null,
-              "delayed": true
-            }
-          ]
-        },
-        {
-          "id": "step_b9ow1t3_irti",
-          "notes": "",
-          "showPreviousStep": true,
-          "entities": {
-            "players": [
-              {
-                "id": "o_0mvluen_ieh8",
-                "side": "offense",
-                "number": 1,
-                "x": 471.67034912109375,
-                "y": 259.5392761230469
-              },
-              {
-                "id": "o_08c2xlq_igs6",
-                "side": "offense",
-                "number": 2,
-                "x": 99.4796142578125,
-                "y": 431.4974365234375
-              },
-              {
-                "id": "o_ywzdjmw_il25",
-                "side": "offense",
-                "number": 3,
-                "x": 421.8439636230469,
-                "y": 455.003173828125
-              },
-              {
-                "id": "o_nuk7dpk_imlq",
-                "side": "offense",
-                "number": 4,
-                "x": 211.97134399414062,
-                "y": 253.5254669189453
-              },
-              {
-                "id": "o_0tfi59z_inu7",
-                "side": "offense",
-                "number": 5,
-                "x": 228.76113891601562,
-                "y": 444.9292907714844
-              }
-            ],
-            "ball": {
-              "x": 493.67034912109375,
-              "y": 278.5392761230469,
-              "ownerId": "o_0mvluen_ieh8"
-            }
-          },
-          "actions": [
-            {
-              "id": "act_hxma8fo_j7xx",
+              "id": "act_6dyh9po_9rh7",
               "type": "screen",
               "actorId": "o_nuk7dpk_imlq",
               "from": {
-                "x": 211.97134399414062,
-                "y": 253.5254669189453
+                "x": 536.35546875,
+                "y": 249.0630645751953
               },
               "to": {
-                "x": 148.17005920410156,
-                "y": 402.95477294921875
+                "x": 530.7267456054688,
+                "y": 402.4456787109375
+              },
+              "targetPlayerId": null
+            },
+            {
+              "id": "act_5wvozk4_9yqd",
+              "type": "move",
+              "actorId": "o_ywzdjmw_il25",
+              "from": {
+                "x": 566.236328125,
+                "y": 434.85540771484375
+              },
+              "to": {
+                "x": 374.5297546386719,
+                "y": 301.12872314453125
+              },
+              "targetPlayerId": null,
+              "control": {
+                "x": 579.97802734375,
+                "y": 329.2723083496094
+              }
+            },
+            {
+              "id": "act_kcn0drr_a7qg",
+              "type": "move",
+              "actorId": "o_08c2xlq_igs6",
+              "from": {
+                "x": 119.8301773071289,
+                "y": 325.05078125
+              },
+              "to": {
+                "x": 164.8599395751953,
+                "y": 409.4815979003906
               },
               "targetPlayerId": null,
               "control": null
             },
             {
-              "id": "act_zc0hslg_5m6c",
-              "type": "dribble",
-              "actorId": "o_0mvluen_ieh8",
-              "from": {
-                "x": 471.67034912109375,
-                "y": 259.5392761230469
-              },
-              "to": {
-                "x": 344.61083984375,
-                "y": 266.95733642578125
-              },
-              "targetPlayerId": null
-            },
-            {
-              "id": "act_hw57iba_5qml",
-              "type": "move",
-              "actorId": "o_0tfi59z_inu7",
-              "from": {
-                "x": 228.76113891601562,
-                "y": 444.9292907714844
-              },
-              "to": {
-                "x": 393.30126953125,
-                "y": 448.2872619628906
-              },
-              "targetPlayerId": null,
-              "delayed": true
-            },
-            {
-              "id": "act_g64lt76_a7f7",
-              "type": "move",
-              "actorId": "o_ywzdjmw_il25",
-              "from": {
-                "x": 421.8439636230469,
-                "y": 455.003173828125
-              },
-              "to": {
-                "x": 527.6197509765625,
-                "y": 342.511474609375
-              },
-              "targetPlayerId": null
-            }
-          ]
-        },
-        {
-          "id": "step_02mpfoo_ne8w",
-          "notes": "",
-          "showPreviousStep": true,
-          "entities": {
-            "players": [
-              {
-                "id": "o_0mvluen_ieh8",
-                "side": "offense",
-                "number": 1,
-                "x": 344.61083984375,
-                "y": 266.95733642578125
-              },
-              {
-                "id": "o_08c2xlq_igs6",
-                "side": "offense",
-                "number": 2,
-                "x": 99.4796142578125,
-                "y": 431.4974365234375
-              },
-              {
-                "id": "o_ywzdjmw_il25",
-                "side": "offense",
-                "number": 3,
-                "x": 527.6197509765625,
-                "y": 342.511474609375
-              },
-              {
-                "id": "o_nuk7dpk_imlq",
-                "side": "offense",
-                "number": 4,
-                "x": 161.52090160074863,
-                "y": 371.6856986536805
-              },
-              {
-                "id": "o_0tfi59z_inu7",
-                "side": "offense",
-                "number": 5,
-                "x": 393.30126953125,
-                "y": 448.2872619628906
-              }
-            ],
-            "ball": {
-              "x": 366.61083984375,
-              "y": 285.95733642578125,
-              "ownerId": "o_0mvluen_ieh8"
-            }
-          },
-          "actions": [
-            {
-              "id": "act_8963j6s_83g8",
+              "id": "act_kott7ig_aj2x",
               "type": "move",
               "actorId": "o_08c2xlq_igs6",
               "from": {
-                "x": 99.4796142578125,
-                "y": 431.4974365234375
+                "x": 164.8599395751953,
+                "y": 409.4815979003906
               },
               "to": {
-                "x": 243.87197875976562,
-                "y": 387.84393310546875
+                "x": 79.02195739746094,
+                "y": 417.9246520996094
               },
               "targetPlayerId": null,
-              "control": {
-                "x": 114.59044647216797,
-                "y": 253.5254669189453
-              }
-            },
-            {
-              "id": "act_5ku62mu_8ove",
-              "type": "pass",
-              "actorId": "o_0mvluen_ieh8",
-              "from": {
-                "x": 344.61083984375,
-                "y": 266.95733642578125
-              },
-              "to": {
-                "x": 235.47706604003906,
-                "y": 402.95477294921875
-              },
-              "targetPlayerId": null,
-              "delayed": true
+              "control": null
             }
           ]
         },
         {
-          "id": "step_jgvywi9_74dt",
+          "id": "step_bt3giw1_b3zc",
           "notes": "",
           "showPreviousStep": false,
           "entities": {
@@ -452,47 +159,625 @@
                 "id": "o_0mvluen_ieh8",
                 "side": "offense",
                 "number": 1,
-                "x": 344.61083984375,
-                "y": 266.95733642578125
+                "x": 169.08148193359375,
+                "y": 178.7040557861328
               },
               {
                 "id": "o_08c2xlq_igs6",
                 "side": "offense",
                 "number": 2,
-                "x": 243.87197875976562,
-                "y": 387.84393310546875
+                "x": 79.02195739746094,
+                "y": 417.9246520996094
               },
               {
                 "id": "o_ywzdjmw_il25",
                 "side": "offense",
                 "number": 3,
-                "x": 527.6197509765625,
-                "y": 342.511474609375
+                "x": 374.5297546386719,
+                "y": 301.12872314453125
               },
               {
                 "id": "o_nuk7dpk_imlq",
                 "side": "offense",
                 "number": 4,
-                "x": 161.52090160074863,
-                "y": 371.6856986536805
+                "x": 531.9736134827032,
+                "y": 368.4685493369494
               },
               {
                 "id": "o_0tfi59z_inu7",
                 "side": "offense",
                 "number": 5,
-                "x": 393.30126953125,
-                "y": 448.2872619628906
+                "x": 221.1471405029297,
+                "y": 451.6969909667969
               }
             ],
             "ball": {
-              "x": 235.47706604003906,
-              "y": 402.95477294921875,
-              "ownerId": null
+              "x": 191.08148193359375,
+              "y": 197.7040557861328,
+              "ownerId": "o_0mvluen_ieh8"
             }
           },
-          "actions": []
+          "actions": [
+            {
+              "id": "act_1q8hxox_b72j",
+              "type": "pass",
+              "actorId": "ball",
+              "from": {
+                "x": 191.08148193359375,
+                "y": 197.7040557861328
+              },
+              "to": {
+                "x": 396.5297546386719,
+                "y": 320.12872314453125
+              },
+              "targetPlayerId": "o_ywzdjmw_il25"
+            },
+            {
+              "id": "act_gv34nuy_bblh",
+              "type": "screen",
+              "actorId": "o_0mvluen_ieh8",
+              "from": {
+                "x": 169.08148193359375,
+                "y": 178.7040557861328
+              },
+              "to": {
+                "x": 124.05171203613281,
+                "y": 386.9667053222656
+              },
+              "targetPlayerId": null,
+              "control": null
+            },
+            {
+              "id": "act_jf8qj8b_bkxx",
+              "type": "move",
+              "actorId": "o_08c2xlq_igs6",
+              "from": {
+                "x": 79.02195739746094,
+                "y": 417.9246520996094
+              },
+              "to": {
+                "x": 250.6979217529297,
+                "y": 234.9912567138672
+              },
+              "targetPlayerId": null,
+              "control": {
+                "x": 118.4229965209961,
+                "y": 246.2487030029297
+              }
+            },
+            {
+              "id": "act_9zqgr55_cw7j",
+              "type": "move",
+              "actorId": "o_nuk7dpk_imlq",
+              "from": {
+                "x": 531.9736134827032,
+                "y": 368.4685493369494
+              },
+              "to": {
+                "x": 439.2600402832031,
+                "y": 446.0682678222656
+              },
+              "targetPlayerId": null
+            }
+          ]
         }
       ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "play_swwr4zi_2v1n",
+      "name": "Texas",
+      "description": "",
+      "tags": [],
+      "courtType": "half",
+      "createdAt": "2026-05-09T19:13:59.723Z",
+      "updatedAt": "2026-12-18T20:45:51.946Z",
+      "steps": [
+        {
+          "id": "step_4j1wu86_2v1n",
+          "notes": "",
+          "entities": {
+            "players": [
+              {
+                "id": "o_fjt5puu_37x0",
+                "side": "offense",
+                "number": 1,
+                "x": 322.24420166015625,
+                "y": 149.06471252441406
+              },
+              {
+                "id": "o_iie3guq_38ue",
+                "side": "offense",
+                "number": 2,
+                "x": 123.03944396972656,
+                "y": 312.65008544921875
+              },
+              {
+                "id": "o_uv7h46s_39i4",
+                "side": "offense",
+                "number": 3,
+                "x": 533.3220825195312,
+                "y": 308.6923828125
+              },
+              {
+                "id": "o_moak56t_3ajg",
+                "side": "offense",
+                "number": 4,
+                "x": 231.21685791015625,
+                "y": 469.6392517089844
+              },
+              {
+                "id": "o_e8bnekq_3bbt",
+                "side": "offense",
+                "number": 5,
+                "x": 422.5061950683594,
+                "y": 469.6392517089844
+              }
+            ],
+            "ball": {
+              "x": 344.24420166015625,
+              "y": 168.06471252441406,
+              "ownerId": "o_fjt5puu_37x0"
+            }
+          },
+          "actions": [
+            {
+              "id": "act_v2pse3d_451c",
+              "type": "pass",
+              "actorId": "o_fjt5puu_37x0",
+              "from": {
+                "x": 322.24420166015625,
+                "y": 149.06471252441406
+              },
+              "to": {
+                "x": 145.03944396972656,
+                "y": 331.65008544921875
+              },
+              "targetPlayerId": "o_iie3guq_38ue"
+            },
+            {
+              "id": "act_jm09s5r_487s",
+              "type": "move",
+              "actorId": "o_uv7h46s_39i4",
+              "from": {
+                "x": 533.3220825195312,
+                "y": 308.6923828125
+              },
+              "to": {
+                "x": 288.0487365722656,
+                "y": 346.3112487792969
+              },
+              "targetPlayerId": null,
+              "control": null,
+              "delayed": true
+            },
+            {
+              "id": "act_pxlb9i7_6t25",
+              "type": "move",
+              "actorId": "o_fjt5puu_37x0",
+              "from": {
+                "x": 322.24420166015625,
+                "y": 149.06471252441406
+              },
+              "to": {
+                "x": 527.3963623046875,
+                "y": 290.1514587402344
+              },
+              "targetPlayerId": null,
+              "control": {
+                "x": 477.92230224609375,
+                "y": 165.79763793945312
+              },
+              "delayed": true
+            }
+          ],
+          "showPreviousStep": false
+        },
+        {
+          "id": "step_tippz9a_556q",
+          "notes": "",
+          "entities": {
+            "players": [
+              {
+                "id": "o_fjt5puu_37x0",
+                "side": "offense",
+                "number": 1,
+                "x": 527.3963623046875,
+                "y": 290.1514587402344
+              },
+              {
+                "id": "o_iie3guq_38ue",
+                "side": "offense",
+                "number": 2,
+                "x": 123.03944396972656,
+                "y": 312.65008544921875
+              },
+              {
+                "id": "o_uv7h46s_39i4",
+                "side": "offense",
+                "number": 3,
+                "x": 288.0487365722656,
+                "y": 346.3112487792969
+              },
+              {
+                "id": "o_moak56t_3ajg",
+                "side": "offense",
+                "number": 4,
+                "x": 231.21685791015625,
+                "y": 469.6392517089844
+              },
+              {
+                "id": "o_e8bnekq_3bbt",
+                "side": "offense",
+                "number": 5,
+                "x": 422.5061950683594,
+                "y": 469.6392517089844
+              }
+            ],
+            "ball": {
+              "x": 145.03944396972656,
+              "y": 331.65008544921875,
+              "ownerId": "o_iie3guq_38ue"
+            }
+          },
+          "actions": [
+            {
+              "id": "act_o9b9er3_5g2t",
+              "type": "move",
+              "actorId": "o_uv7h46s_39i4",
+              "from": {
+                "x": 288.0487365722656,
+                "y": 346.3112487792969
+              },
+              "to": {
+                "x": 324.8826599121094,
+                "y": 187.3225860595703
+              },
+              "targetPlayerId": null
+            },
+            {
+              "id": "act_eq91ksn_hbye",
+              "type": "move",
+              "actorId": "o_moak56t_3ajg",
+              "from": {
+                "x": 231.21685791015625,
+                "y": 469.6392517089844
+              },
+              "to": {
+                "x": 100.12965393066406,
+                "y": 484.0621337890625
+              },
+              "targetPlayerId": null,
+              "delayed": true
+            }
+          ],
+          "showPreviousStep": true
+        },
+        {
+          "id": "step_zflyam1_5kts",
+          "notes": "",
+          "entities": {
+            "players": [
+              {
+                "id": "o_fjt5puu_37x0",
+                "side": "offense",
+                "number": 1,
+                "x": 527.3963623046875,
+                "y": 290.1514587402344
+              },
+              {
+                "id": "o_iie3guq_38ue",
+                "side": "offense",
+                "number": 2,
+                "x": 123.03944396972656,
+                "y": 312.65008544921875
+              },
+              {
+                "id": "o_uv7h46s_39i4",
+                "side": "offense",
+                "number": 3,
+                "x": 324.8826599121094,
+                "y": 187.3225860595703
+              },
+              {
+                "id": "o_moak56t_3ajg",
+                "side": "offense",
+                "number": 4,
+                "x": 100.12965393066406,
+                "y": 484.0621337890625
+              },
+              {
+                "id": "o_e8bnekq_3bbt",
+                "side": "offense",
+                "number": 5,
+                "x": 422.5061950683594,
+                "y": 469.6392517089844
+              }
+            ],
+            "ball": {
+              "x": 145.03944396972656,
+              "y": 331.65008544921875,
+              "ownerId": "o_iie3guq_38ue"
+            }
+          },
+          "actions": [
+            {
+              "id": "act_u5omvbm_5okv",
+              "type": "pass",
+              "actorId": "ball",
+              "from": {
+                "x": 145.03944396972656,
+                "y": 331.65008544921875
+              },
+              "to": {
+                "x": 346.8826599121094,
+                "y": 206.3225860595703
+              },
+              "targetPlayerId": "o_uv7h46s_39i4"
+            }
+          ],
+          "showPreviousStep": true
+        },
+        {
+          "id": "step_4ckpqco_66ub",
+          "notes": "",
+          "entities": {
+            "players": [
+              {
+                "id": "o_fjt5puu_37x0",
+                "side": "offense",
+                "number": 1,
+                "x": 527.3963623046875,
+                "y": 290.1514587402344
+              },
+              {
+                "id": "o_iie3guq_38ue",
+                "side": "offense",
+                "number": 2,
+                "x": 123.03944396972656,
+                "y": 312.65008544921875
+              },
+              {
+                "id": "o_uv7h46s_39i4",
+                "side": "offense",
+                "number": 3,
+                "x": 324.8826599121094,
+                "y": 187.3225860595703
+              },
+              {
+                "id": "o_moak56t_3ajg",
+                "side": "offense",
+                "number": 4,
+                "x": 100.12965393066406,
+                "y": 484.0621337890625
+              },
+              {
+                "id": "o_e8bnekq_3bbt",
+                "side": "offense",
+                "number": 5,
+                "x": 422.5061950683594,
+                "y": 469.6392517089844
+              }
+            ],
+            "ball": {
+              "x": 346.8826599121094,
+              "y": 206.3225860595703,
+              "ownerId": "o_uv7h46s_39i4"
+            }
+          },
+          "actions": [
+            {
+              "id": "act_pc85qtz_689z",
+              "type": "pass",
+              "actorId": "o_uv7h46s_39i4",
+              "from": {
+                "x": 324.8826599121094,
+                "y": 187.3225860595703
+              },
+              "to": {
+                "x": 549.3963623046875,
+                "y": 309.1514587402344
+              },
+              "targetPlayerId": "o_fjt5puu_37x0"
+            },
+            {
+              "id": "act_60vsezg_7v7g",
+              "type": "move",
+              "actorId": "o_iie3guq_38ue",
+              "from": {
+                "x": 123.03944396972656,
+                "y": 312.65008544921875
+              },
+              "to": {
+                "x": 384.3226623535156,
+                "y": 354.3340759277344
+              },
+              "targetPlayerId": null,
+              "delayed": true,
+              "control": null
+            },
+            {
+              "id": "act_5hrk9dy_890e",
+              "type": "move",
+              "actorId": "o_uv7h46s_39i4",
+              "from": {
+                "x": 324.8826599121094,
+                "y": 187.3225860595703
+              },
+              "to": {
+                "x": 138.28929138183594,
+                "y": 295.5
+              },
+              "targetPlayerId": null,
+              "control": {
+                "x": 197.12335205078125,
+                "y": 224.63169860839844
+              },
+              "delayed": true
+            },
+            {
+              "id": "act_esgmssf_i0es",
+              "type": "move",
+              "actorId": "o_moak56t_3ajg",
+              "from": {
+                "x": 100.12965393066406,
+                "y": 484.0621337890625
+              },
+              "to": {
+                "x": 239.4404754638672,
+                "y": 464.3616027832031
+              },
+              "targetPlayerId": null
+            }
+          ],
+          "showPreviousStep": false
+        },
+        {
+          "id": "step_u2778w0_6uv3",
+          "notes": "",
+          "entities": {
+            "players": [
+              {
+                "id": "o_fjt5puu_37x0",
+                "side": "offense",
+                "number": 1,
+                "x": 527.3963623046875,
+                "y": 290.1514587402344
+              },
+              {
+                "id": "o_iie3guq_38ue",
+                "side": "offense",
+                "number": 2,
+                "x": 384.3226623535156,
+                "y": 354.3340759277344
+              },
+              {
+                "id": "o_uv7h46s_39i4",
+                "side": "offense",
+                "number": 3,
+                "x": 138.28929138183594,
+                "y": 295.5
+              },
+              {
+                "id": "o_moak56t_3ajg",
+                "side": "offense",
+                "number": 4,
+                "x": 239.4404754638672,
+                "y": 464.3616027832031
+              },
+              {
+                "id": "o_e8bnekq_3bbt",
+                "side": "offense",
+                "number": 5,
+                "x": 422.5061950683594,
+                "y": 469.6392517089844
+              }
+            ],
+            "ball": {
+              "x": 549.3963623046875,
+              "y": 309.1514587402344,
+              "ownerId": "o_fjt5puu_37x0"
+            }
+          },
+          "actions": [
+            {
+              "id": "act_ydj4mc8_6zay",
+              "type": "move",
+              "actorId": "o_iie3guq_38ue",
+              "from": {
+                "x": 384.3226623535156,
+                "y": 354.3340759277344
+              },
+              "to": {
+                "x": 335.4365539550781,
+                "y": 200.51495361328125
+              },
+              "targetPlayerId": null
+            },
+            {
+              "id": "act_k2b2igm_i62z",
+              "type": "move",
+              "actorId": "o_e8bnekq_3bbt",
+              "from": {
+                "x": 422.5061950683594,
+                "y": 469.6392517089844
+              },
+              "to": {
+                "x": 550.42724609375,
+                "y": 486.8764953613281
+              },
+              "targetPlayerId": null
+            }
+          ],
+          "showPreviousStep": true
+        },
+        {
+          "id": "step_0owuxlm_7447",
+          "notes": "",
+          "entities": {
+            "players": [
+              {
+                "id": "o_fjt5puu_37x0",
+                "side": "offense",
+                "number": 1,
+                "x": 527.3963623046875,
+                "y": 290.1514587402344
+              },
+              {
+                "id": "o_iie3guq_38ue",
+                "side": "offense",
+                "number": 2,
+                "x": 335.4365539550781,
+                "y": 200.51495361328125
+              },
+              {
+                "id": "o_uv7h46s_39i4",
+                "side": "offense",
+                "number": 3,
+                "x": 138.28929138183594,
+                "y": 295.5
+              },
+              {
+                "id": "o_moak56t_3ajg",
+                "side": "offense",
+                "number": 4,
+                "x": 239.4404754638672,
+                "y": 464.3616027832031
+              },
+              {
+                "id": "o_e8bnekq_3bbt",
+                "side": "offense",
+                "number": 5,
+                "x": 550.42724609375,
+                "y": 486.8764953613281
+              }
+            ],
+            "ball": {
+              "x": 549.3963623046875,
+              "y": 309.1514587402344,
+              "ownerId": "o_fjt5puu_37x0"
+            }
+          },
+          "actions": [
+            {
+              "id": "act_snl4k3g_75vr",
+              "type": "pass",
+              "actorId": "o_fjt5puu_37x0",
+              "from": {
+                "x": 527.3963623046875,
+                "y": 290.1514587402344
+              },
+              "to": {
+                "x": 357.4365539550781,
+                "y": 219.51495361328125
+              },
+              "targetPlayerId": "o_iie3guq_38ue"
+            }
+          ],
+          "showPreviousStep": true
+        }
+      ],
+      "categoryId": "category_cve56a7_wttd"
     },
     {
       "schemaVersion": 1,
@@ -502,7 +787,7 @@
       "tags": [],
       "courtType": "half",
       "createdAt": "2026-10-26T22:22:14.294Z",
-      "updatedAt": "2026-10-27T02:08:50.919Z",
+      "updatedAt": "2026-12-18T20:47:36.667Z",
       "steps": [
         {
           "id": "step_x0jwe6f_nrbq",
@@ -890,7 +1175,7 @@
       "tags": [],
       "courtType": "half",
       "createdAt": "2026-10-26T23:21:55.352Z",
-      "updatedAt": "2026-10-27T11:15:02.386Z",
+      "updatedAt": "2026-12-19T23:09:25.247Z",
       "steps": [
         {
           "id": "step_94yp4x3_sihk",
@@ -1240,7 +1525,7 @@
       "categoryId": "category_v7mm9vr_wna8",
       "courtType": "full",
       "createdAt": "2026-10-27T01:25:07.132Z",
-      "updatedAt": "2026-11-03T19:22:11.727Z",
+      "updatedAt": "2026-11-03T19:22:18.009Z",
       "steps": [
         {
           "id": "step_wwemlef_7lqk",
@@ -4201,476 +4486,616 @@
     },
     {
       "schemaVersion": 1,
-      "id": "play_swwr4zi_2v1n",
-      "name": "Zone motion",
+      "id": "play_xex2wn6_q5gh",
+      "name": "Rodeo",
       "description": "",
       "tags": [],
+      "categoryId": "category_cve56a7_wttd",
       "courtType": "half",
-      "createdAt": "2026-05-09T19:13:59.723Z",
-      "updatedAt": "2026-11-03T19:19:50.565Z",
+      "createdAt": "2026-12-16T18:55:21.377Z",
+      "updatedAt": "2026-12-18T20:36:20.380Z",
       "steps": [
         {
-          "id": "step_4j1wu86_2v1n",
+          "id": "step_p24ipzu_q5gh",
           "notes": "",
+          "showPreviousStep": false,
           "entities": {
             "players": [
               {
-                "id": "o_fjt5puu_37x0",
+                "id": "o_teb5ofb_qg31",
                 "side": "offense",
                 "number": 1,
-                "x": 322.24420166015625,
-                "y": 149.06471252441406
+                "x": 328.09283447265625,
+                "y": 146.3389129638672
               },
               {
-                "id": "o_iie3guq_38ue",
+                "id": "o_bm79gfl_qjb9",
                 "side": "offense",
                 "number": 2,
-                "x": 123.03944396972656,
-                "y": 312.65008544921875
+                "x": 550.42724609375,
+                "y": 236.3984375
               },
               {
-                "id": "o_uv7h46s_39i4",
+                "id": "o_yqvbzjt_qk2l",
                 "side": "offense",
                 "number": 3,
-                "x": 533.3220825195312,
-                "y": 308.6923828125
+                "x": 97.31529235839844,
+                "y": 264.54205322265625
               },
               {
-                "id": "o_moak56t_3ajg",
+                "id": "o_s9xwx64_qmcg",
                 "side": "offense",
                 "number": 4,
-                "x": 231.21685791015625,
-                "y": 469.6392517089844
+                "x": 419.55950927734375,
+                "y": 465.768798828125
               },
               {
-                "id": "o_e8bnekq_3bbt",
+                "id": "o_3e3zag8_qmyh",
                 "side": "offense",
                 "number": 5,
-                "x": 422.5061950683594,
-                "y": 469.6392517089844
+                "x": 235.21893310546875,
+                "y": 458.7328796386719
+              }
+            ],
+            "ball": null
+          },
+          "actions": []
+        },
+        {
+          "id": "step_5vtvgxo_qr5j",
+          "notes": "",
+          "showPreviousStep": false,
+          "entities": {
+            "players": [
+              {
+                "id": "o_teb5ofb_qg31",
+                "side": "offense",
+                "number": 1,
+                "x": 328.09283447265625,
+                "y": 146.3389129638672
+              },
+              {
+                "id": "o_bm79gfl_qjb9",
+                "side": "offense",
+                "number": 2,
+                "x": 550.42724609375,
+                "y": 236.3984375
+              },
+              {
+                "id": "o_yqvbzjt_qk2l",
+                "side": "offense",
+                "number": 3,
+                "x": 97.31529235839844,
+                "y": 264.54205322265625
+              },
+              {
+                "id": "o_s9xwx64_qmcg",
+                "side": "offense",
+                "number": 4,
+                "x": 419.55950927734375,
+                "y": 465.768798828125
+              },
+              {
+                "id": "o_3e3zag8_qmyh",
+                "side": "offense",
+                "number": 5,
+                "x": 235.21893310546875,
+                "y": 458.7328796386719
               }
             ],
             "ball": {
-              "x": 344.24420166015625,
-              "y": 168.06471252441406,
-              "ownerId": "o_fjt5puu_37x0"
+              "x": 350.09283447265625,
+              "y": 165.3389129638672,
+              "ownerId": "o_teb5ofb_qg31"
             }
           },
           "actions": [
             {
-              "id": "act_v2pse3d_451c",
+              "id": "act_1thwlch_qu18",
               "type": "pass",
-              "actorId": "o_fjt5puu_37x0",
+              "actorId": "o_teb5ofb_qg31",
               "from": {
-                "x": 322.24420166015625,
-                "y": 149.06471252441406
+                "x": 328.09283447265625,
+                "y": 146.3389129638672
               },
               "to": {
-                "x": 145.03944396972656,
-                "y": 331.65008544921875
+                "x": 119.31529235839844,
+                "y": 283.54205322265625
               },
-              "targetPlayerId": "o_iie3guq_38ue"
+              "targetPlayerId": "o_yqvbzjt_qk2l"
             },
             {
-              "id": "act_jm09s5r_487s",
+              "id": "act_u16cjys_rbis",
               "type": "move",
-              "actorId": "o_uv7h46s_39i4",
+              "actorId": "o_bm79gfl_qjb9",
               "from": {
-                "x": 533.3220825195312,
-                "y": 308.6923828125
+                "x": 550.42724609375,
+                "y": 236.3984375
               },
               "to": {
-                "x": 288.0487365722656,
-                "y": 346.3112487792969
+                "x": 263.362548828125,
+                "y": 319.42205810546875
               },
               "targetPlayerId": null,
-              "control": null,
               "delayed": true
             },
             {
-              "id": "act_pxlb9i7_6t25",
+              "id": "act_1tzws2i_rezx",
               "type": "move",
-              "actorId": "o_fjt5puu_37x0",
+              "actorId": "o_3e3zag8_qmyh",
               "from": {
-                "x": 322.24420166015625,
-                "y": 149.06471252441406
+                "x": 235.21893310546875,
+                "y": 458.7328796386719
               },
               "to": {
-                "x": 527.3963623046875,
-                "y": 290.1514587402344
+                "x": 93.09375762939453,
+                "y": 475.6190490722656
               },
               "targetPlayerId": null,
-              "control": {
-                "x": 477.92230224609375,
-                "y": 165.79763793945312
-              },
               "delayed": true
             }
-          ],
-          "showPreviousStep": false
+          ]
         },
         {
-          "id": "step_tippz9a_556q",
+          "id": "step_dgzvd0c_rnsl",
           "notes": "",
+          "showPreviousStep": false,
           "entities": {
             "players": [
               {
-                "id": "o_fjt5puu_37x0",
+                "id": "o_teb5ofb_qg31",
                 "side": "offense",
                 "number": 1,
-                "x": 527.3963623046875,
-                "y": 290.1514587402344
+                "x": 328.09283447265625,
+                "y": 146.3389129638672
               },
               {
-                "id": "o_iie3guq_38ue",
+                "id": "o_bm79gfl_qjb9",
                 "side": "offense",
                 "number": 2,
-                "x": 123.03944396972656,
-                "y": 312.65008544921875
+                "x": 263.362548828125,
+                "y": 319.42205810546875
               },
               {
-                "id": "o_uv7h46s_39i4",
+                "id": "o_yqvbzjt_qk2l",
                 "side": "offense",
                 "number": 3,
-                "x": 288.0487365722656,
-                "y": 346.3112487792969
+                "x": 97.31529235839844,
+                "y": 264.54205322265625
               },
               {
-                "id": "o_moak56t_3ajg",
+                "id": "o_s9xwx64_qmcg",
                 "side": "offense",
                 "number": 4,
-                "x": 231.21685791015625,
-                "y": 469.6392517089844
+                "x": 419.55950927734375,
+                "y": 465.768798828125
               },
               {
-                "id": "o_e8bnekq_3bbt",
+                "id": "o_3e3zag8_qmyh",
                 "side": "offense",
                 "number": 5,
-                "x": 422.5061950683594,
-                "y": 469.6392517089844
+                "x": 93.09375762939453,
+                "y": 475.6190490722656
               }
             ],
             "ball": {
-              "x": 145.03944396972656,
-              "y": 331.65008544921875,
-              "ownerId": "o_iie3guq_38ue"
+              "x": 119.31529235839844,
+              "y": 283.54205322265625,
+              "ownerId": "o_yqvbzjt_qk2l"
             }
           },
           "actions": [
             {
-              "id": "act_o9b9er3_5g2t",
-              "type": "move",
-              "actorId": "o_uv7h46s_39i4",
-              "from": {
-                "x": 288.0487365722656,
-                "y": 346.3112487792969
-              },
-              "to": {
-                "x": 324.8826599121094,
-                "y": 187.3225860595703
-              },
-              "targetPlayerId": null
-            }
-          ],
-          "showPreviousStep": true
-        },
-        {
-          "id": "step_zflyam1_5kts",
-          "notes": "",
-          "entities": {
-            "players": [
-              {
-                "id": "o_fjt5puu_37x0",
-                "side": "offense",
-                "number": 1,
-                "x": 527.3963623046875,
-                "y": 290.1514587402344
-              },
-              {
-                "id": "o_iie3guq_38ue",
-                "side": "offense",
-                "number": 2,
-                "x": 123.03944396972656,
-                "y": 312.65008544921875
-              },
-              {
-                "id": "o_uv7h46s_39i4",
-                "side": "offense",
-                "number": 3,
-                "x": 324.8826599121094,
-                "y": 187.3225860595703
-              },
-              {
-                "id": "o_moak56t_3ajg",
-                "side": "offense",
-                "number": 4,
-                "x": 231.21685791015625,
-                "y": 469.6392517089844
-              },
-              {
-                "id": "o_e8bnekq_3bbt",
-                "side": "offense",
-                "number": 5,
-                "x": 422.5061950683594,
-                "y": 469.6392517089844
-              }
-            ],
-            "ball": {
-              "x": 145.03944396972656,
-              "y": 331.65008544921875,
-              "ownerId": "o_iie3guq_38ue"
-            }
-          },
-          "actions": [
-            {
-              "id": "act_u5omvbm_5okv",
+              "id": "act_10ed8wq_rqmn",
               "type": "pass",
               "actorId": "ball",
               "from": {
-                "x": 145.03944396972656,
-                "y": 331.65008544921875
+                "x": 119.31529235839844,
+                "y": 283.54205322265625
               },
               "to": {
-                "x": 346.8826599121094,
-                "y": 206.3225860595703
+                "x": 115.09375762939453,
+                "y": 494.6190490722656
               },
-              "targetPlayerId": "o_uv7h46s_39i4"
+              "targetPlayerId": "o_3e3zag8_qmyh"
+            },
+            {
+              "id": "act_h84lr0o_rtql",
+              "type": "move",
+              "actorId": "o_bm79gfl_qjb9",
+              "from": {
+                "x": 263.362548828125,
+                "y": 319.42205810546875
+              },
+              "to": {
+                "x": 236.62611389160156,
+                "y": 475.6190490722656
+              },
+              "targetPlayerId": null
+            },
+            {
+              "id": "act_bc8pj7g_rwtr",
+              "type": "move",
+              "actorId": "o_s9xwx64_qmcg",
+              "from": {
+                "x": 419.55950927734375,
+                "y": 465.768798828125
+              },
+              "to": {
+                "x": 257.73382568359375,
+                "y": 334.9010314941406
+              },
+              "targetPlayerId": null,
+              "delayed": true
             }
-          ],
-          "showPreviousStep": true
+          ]
         },
         {
-          "id": "step_4ckpqco_66ub",
+          "id": "step_4tre689_stuw",
           "notes": "",
+          "showPreviousStep": false,
           "entities": {
             "players": [
               {
-                "id": "o_fjt5puu_37x0",
+                "id": "o_teb5ofb_qg31",
                 "side": "offense",
                 "number": 1,
-                "x": 527.3963623046875,
-                "y": 290.1514587402344
+                "x": 328.09283447265625,
+                "y": 146.3389129638672
               },
               {
-                "id": "o_iie3guq_38ue",
+                "id": "o_bm79gfl_qjb9",
                 "side": "offense",
                 "number": 2,
-                "x": 123.03944396972656,
-                "y": 312.65008544921875
+                "x": 236.62611389160156,
+                "y": 475.6190490722656
               },
               {
-                "id": "o_uv7h46s_39i4",
+                "id": "o_yqvbzjt_qk2l",
                 "side": "offense",
                 "number": 3,
-                "x": 324.8826599121094,
-                "y": 187.3225860595703
+                "x": 97.31529235839844,
+                "y": 264.54205322265625
               },
               {
-                "id": "o_moak56t_3ajg",
+                "id": "o_s9xwx64_qmcg",
                 "side": "offense",
                 "number": 4,
-                "x": 231.21685791015625,
-                "y": 469.6392517089844
+                "x": 257.73382568359375,
+                "y": 334.9010314941406
               },
               {
-                "id": "o_e8bnekq_3bbt",
+                "id": "o_3e3zag8_qmyh",
                 "side": "offense",
                 "number": 5,
-                "x": 422.5061950683594,
-                "y": 469.6392517089844
+                "x": 93.09375762939453,
+                "y": 475.6190490722656
               }
             ],
             "ball": {
-              "x": 346.8826599121094,
-              "y": 206.3225860595703,
-              "ownerId": "o_uv7h46s_39i4"
+              "x": 115.09375762939453,
+              "y": 494.6190490722656,
+              "ownerId": "o_3e3zag8_qmyh"
             }
           },
           "actions": [
             {
-              "id": "act_pc85qtz_689z",
-              "type": "pass",
-              "actorId": "o_uv7h46s_39i4",
-              "from": {
-                "x": 324.8826599121094,
-                "y": 187.3225860595703
-              },
-              "to": {
-                "x": 549.3963623046875,
-                "y": 309.1514587402344
-              },
-              "targetPlayerId": "o_fjt5puu_37x0"
-            },
-            {
-              "id": "act_60vsezg_7v7g",
+              "id": "act_m4jmxpx_thbe",
               "type": "move",
-              "actorId": "o_iie3guq_38ue",
+              "actorId": "o_bm79gfl_qjb9",
               "from": {
-                "x": 123.03944396972656,
-                "y": 312.65008544921875
+                "x": 236.62611389160156,
+                "y": 475.6190490722656
               },
               "to": {
-                "x": 384.3226623535156,
-                "y": 354.3340759277344
-              },
-              "targetPlayerId": null,
-              "delayed": true,
-              "control": null
-            },
-            {
-              "id": "act_5hrk9dy_890e",
-              "type": "move",
-              "actorId": "o_uv7h46s_39i4",
-              "from": {
-                "x": 324.8826599121094,
-                "y": 187.3225860595703
-              },
-              "to": {
-                "x": 138.28929138183594,
-                "y": 295.5
+                "x": 537.7626342773438,
+                "y": 316.6076965332031
               },
               "targetPlayerId": null,
               "control": {
-                "x": 197.12335205078125,
-                "y": 224.63169860839844
-              },
-              "delayed": true
-            }
-          ],
-          "showPreviousStep": false
-        },
-        {
-          "id": "step_u2778w0_6uv3",
-          "notes": "",
-          "entities": {
-            "players": [
-              {
-                "id": "o_fjt5puu_37x0",
-                "side": "offense",
-                "number": 1,
-                "x": 527.3963623046875,
-                "y": 290.1514587402344
-              },
-              {
-                "id": "o_iie3guq_38ue",
-                "side": "offense",
-                "number": 2,
-                "x": 384.3226623535156,
-                "y": 354.3340759277344
-              },
-              {
-                "id": "o_uv7h46s_39i4",
-                "side": "offense",
-                "number": 3,
-                "x": 138.28929138183594,
-                "y": 295.5
-              },
-              {
-                "id": "o_moak56t_3ajg",
-                "side": "offense",
-                "number": 4,
-                "x": 231.21685791015625,
-                "y": 469.6392517089844
-              },
-              {
-                "id": "o_e8bnekq_3bbt",
-                "side": "offense",
-                "number": 5,
-                "x": 422.5061950683594,
-                "y": 469.6392517089844
+                "x": 444.8887634277344,
+                "y": 491.0980224609375
               }
-            ],
-            "ball": {
-              "x": 549.3963623046875,
-              "y": 309.1514587402344,
-              "ownerId": "o_fjt5puu_37x0"
-            }
-          },
-          "actions": [
+            },
             {
-              "id": "act_ydj4mc8_6zay",
-              "type": "move",
-              "actorId": "o_iie3guq_38ue",
+              "id": "act_re1192n_toa3",
+              "type": "pass",
+              "actorId": "o_3e3zag8_qmyh",
               "from": {
-                "x": 384.3226623535156,
-                "y": 354.3340759277344
+                "x": 93.09375762939453,
+                "y": 475.6190490722656
               },
               "to": {
-                "x": 335.4365539550781,
-                "y": 200.51495361328125
+                "x": 119.31529235839844,
+                "y": 283.54205322265625
+              },
+              "targetPlayerId": "o_yqvbzjt_qk2l"
+            },
+            {
+              "id": "act_6656u03_tq16",
+              "type": "pass",
+              "actorId": "o_yqvbzjt_qk2l",
+              "from": {
+                "x": 97.31529235839844,
+                "y": 264.54205322265625
+              },
+              "to": {
+                "x": 350.09283447265625,
+                "y": 165.3389129638672
+              },
+              "targetPlayerId": "o_teb5ofb_qg31",
+              "delayed": true
+            },
+            {
+              "id": "act_5ekl5f1_u07m",
+              "type": "move",
+              "actorId": "o_s9xwx64_qmcg",
+              "from": {
+                "x": 257.73382568359375,
+                "y": 334.9010314941406
+              },
+              "to": {
+                "x": 412.52362060546875,
+                "y": 469.9903259277344
               },
               "targetPlayerId": null
             }
-          ],
-          "showPreviousStep": true
+          ]
         },
         {
-          "id": "step_0owuxlm_7447",
+          "id": "step_2nlkur5_u9ry",
           "notes": "",
+          "showPreviousStep": false,
           "entities": {
             "players": [
               {
-                "id": "o_fjt5puu_37x0",
+                "id": "o_teb5ofb_qg31",
                 "side": "offense",
                 "number": 1,
-                "x": 527.3963623046875,
-                "y": 290.1514587402344
+                "x": 328.09283447265625,
+                "y": 146.3389129638672
               },
               {
-                "id": "o_iie3guq_38ue",
+                "id": "o_bm79gfl_qjb9",
                 "side": "offense",
                 "number": 2,
-                "x": 335.4365539550781,
-                "y": 200.51495361328125
+                "x": 537.7626342773438,
+                "y": 316.6076965332031
               },
               {
-                "id": "o_uv7h46s_39i4",
+                "id": "o_yqvbzjt_qk2l",
                 "side": "offense",
                 "number": 3,
-                "x": 138.28929138183594,
-                "y": 295.5
+                "x": 97.31529235839844,
+                "y": 264.54205322265625
               },
               {
-                "id": "o_moak56t_3ajg",
+                "id": "o_s9xwx64_qmcg",
                 "side": "offense",
                 "number": 4,
-                "x": 231.21685791015625,
-                "y": 469.6392517089844
+                "x": 412.52362060546875,
+                "y": 469.9903259277344
               },
               {
-                "id": "o_e8bnekq_3bbt",
+                "id": "o_3e3zag8_qmyh",
                 "side": "offense",
                 "number": 5,
-                "x": 422.5061950683594,
-                "y": 469.6392517089844
+                "x": 93.09375762939453,
+                "y": 475.6190490722656
               }
             ],
             "ball": {
-              "x": 549.3963623046875,
-              "y": 309.1514587402344,
-              "ownerId": "o_fjt5puu_37x0"
+              "x": 350.09283447265625,
+              "y": 165.3389129638672,
+              "ownerId": "o_teb5ofb_qg31"
             }
           },
           "actions": [
             {
-              "id": "act_snl4k3g_75vr",
-              "type": "pass",
-              "actorId": "o_fjt5puu_37x0",
+              "id": "act_48vxims_uc0s",
+              "type": "move",
+              "actorId": "o_3e3zag8_qmyh",
               "from": {
-                "x": 527.3963623046875,
-                "y": 290.1514587402344
+                "x": 93.09375762939453,
+                "y": 475.6190490722656
               },
               "to": {
-                "x": 357.4365539550781,
-                "y": 219.51495361328125
+                "x": 245.06919860839844,
+                "y": 461.5472412109375
               },
-              "targetPlayerId": "o_iie3guq_38ue"
+              "targetPlayerId": null
+            },
+            {
+              "id": "act_ql0g5rz_ufv7",
+              "type": "pass",
+              "actorId": "o_teb5ofb_qg31",
+              "from": {
+                "x": 328.09283447265625,
+                "y": 146.3389129638672
+              },
+              "to": {
+                "x": 559.7626342773438,
+                "y": 335.6076965332031
+              },
+              "targetPlayerId": "o_bm79gfl_qjb9"
+            },
+            {
+              "id": "act_xo4tah8_ujg0",
+              "type": "move",
+              "actorId": "o_s9xwx64_qmcg",
+              "from": {
+                "x": 412.52362060546875,
+                "y": 469.9903259277344
+              },
+              "to": {
+                "x": 558.870361328125,
+                "y": 479.840576171875
+              },
+              "targetPlayerId": null,
+              "delayed": true
             }
-          ],
-          "showPreviousStep": true
+          ]
+        },
+        {
+          "id": "step_hbaoy4r_uql1",
+          "notes": "",
+          "showPreviousStep": false,
+          "entities": {
+            "players": [
+              {
+                "id": "o_teb5ofb_qg31",
+                "side": "offense",
+                "number": 1,
+                "x": 328.09283447265625,
+                "y": 146.3389129638672
+              },
+              {
+                "id": "o_bm79gfl_qjb9",
+                "side": "offense",
+                "number": 2,
+                "x": 537.7626342773438,
+                "y": 316.6076965332031
+              },
+              {
+                "id": "o_yqvbzjt_qk2l",
+                "side": "offense",
+                "number": 3,
+                "x": 97.31529235839844,
+                "y": 264.54205322265625
+              },
+              {
+                "id": "o_s9xwx64_qmcg",
+                "side": "offense",
+                "number": 4,
+                "x": 558.870361328125,
+                "y": 479.840576171875
+              },
+              {
+                "id": "o_3e3zag8_qmyh",
+                "side": "offense",
+                "number": 5,
+                "x": 245.06919860839844,
+                "y": 461.5472412109375
+              }
+            ],
+            "ball": {
+              "x": 559.7626342773438,
+              "y": 335.6076965332031,
+              "ownerId": "o_bm79gfl_qjb9"
+            }
+          },
+          "actions": [
+            {
+              "id": "act_57ayxpb_uslg",
+              "type": "move",
+              "actorId": "o_yqvbzjt_qk2l",
+              "from": {
+                "x": 97.31529235839844,
+                "y": 264.54205322265625
+              },
+              "to": {
+                "x": 397.0446472167969,
+                "y": 327.8651428222656
+              },
+              "targetPlayerId": null
+            },
+            {
+              "id": "act_y4sv1kx_ux9q",
+              "type": "pass",
+              "actorId": "o_bm79gfl_qjb9",
+              "from": {
+                "x": 537.7626342773438,
+                "y": 316.6076965332031
+              },
+              "to": {
+                "x": 580.870361328125,
+                "y": 498.840576171875
+              },
+              "targetPlayerId": "o_s9xwx64_qmcg",
+              "delayed": true
+            }
+          ]
+        },
+        {
+          "id": "step_xst6ao9_v8cb",
+          "notes": "",
+          "showPreviousStep": false,
+          "entities": {
+            "players": [
+              {
+                "id": "o_teb5ofb_qg31",
+                "side": "offense",
+                "number": 1,
+                "x": 328.09283447265625,
+                "y": 146.3389129638672
+              },
+              {
+                "id": "o_bm79gfl_qjb9",
+                "side": "offense",
+                "number": 2,
+                "x": 537.7626342773438,
+                "y": 316.6076965332031
+              },
+              {
+                "id": "o_yqvbzjt_qk2l",
+                "side": "offense",
+                "number": 3,
+                "x": 397.0446472167969,
+                "y": 327.8651428222656
+              },
+              {
+                "id": "o_s9xwx64_qmcg",
+                "side": "offense",
+                "number": 4,
+                "x": 558.870361328125,
+                "y": 479.840576171875
+              },
+              {
+                "id": "o_3e3zag8_qmyh",
+                "side": "offense",
+                "number": 5,
+                "x": 245.06919860839844,
+                "y": 461.5472412109375
+              }
+            ],
+            "ball": {
+              "x": 580.870361328125,
+              "y": 498.840576171875,
+              "ownerId": "o_s9xwx64_qmcg"
+            }
+          },
+          "actions": [
+            {
+              "id": "act_inipvnd_vask",
+              "type": "move",
+              "actorId": "o_yqvbzjt_qk2l",
+              "from": {
+                "x": 397.0446472167969,
+                "y": 327.8651428222656
+              },
+              "to": {
+                "x": 423.78106689453125,
+                "y": 475.6190490722656
+              },
+              "targetPlayerId": null
+            },
+            {
+              "id": "act_bvb94jv_vd61",
+              "type": "move",
+              "actorId": "o_3e3zag8_qmyh",
+              "from": {
+                "x": 245.06919860839844,
+                "y": 461.5472412109375
+              },
+              "to": {
+                "x": 411.116455078125,
+                "y": 336.3082275390625
+              },
+              "targetPlayerId": null
+            }
+          ]
         }
-      ],
-      "categoryId": "category_cve56a7_wttd"
+      ]
     }
   ]
 }
